@@ -10,7 +10,7 @@ load_dotenv()
 
 # Initialize the Google Gemini API client (LLM)
 gemini_client = ChatGoogleGenerativeAI(
-    model="gemini-2.5-flash-lite",  # <-- normal hyphens!
+    model="gemini-2.5-flash-lite",
     google_api_key=os.getenv("GOOGLE_API_KEY"),
     temperature=0
 )
